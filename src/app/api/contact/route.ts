@@ -27,26 +27,30 @@ export async function POST(request: Request) {
     };
 
     // Save to a local flat JSON file inside project's src/data dir to act as backup persistence
-    const dirPath = path.join(process.cwd(), "src", "data");
-    const filePath = path.join(dirPath, "messages.json");
+    try {
+      const dirPath = path.join(process.cwd(), "src", "data");
+      const filePath = path.join(dirPath, "messages.json");
 
-    // Ensure directory exists
-    if (!fs.existsSync(dirPath)) {
-      fs.mkdirSync(dirPath, { recursive: true });
-    }
-
-    let messages = [];
-    if (fs.existsSync(filePath)) {
-      try {
-        const fileContent = fs.readFileSync(filePath, "utf-8");
-        messages = JSON.parse(fileContent || "[]");
-      } catch (e) {
-        console.error("Error reading messages.json backup:", e);
+      // Ensure directory exists
+      if (!fs.existsSync(dirPath)) {
+        fs.mkdirSync(dirPath, { recursive: true });
       }
-    }
 
-    messages.push(newMessage);
-    fs.writeFileSync(filePath, JSON.stringify(messages, null, 2), "utf-8");
+      let messages = [];
+      if (fs.existsSync(filePath)) {
+        try {
+          const fileContent = fs.readFileSync(filePath, "utf-8");
+          messages = JSON.parse(fileContent || "[]");
+        } catch (e) {
+          console.error("Error reading messages.json backup:", e);
+        }
+      }
+
+      messages.push(newMessage);
+      fs.writeFileSync(filePath, JSON.stringify(messages, null, 2), "utf-8");
+    } catch (fsError) {
+      console.warn("Could not save to local JSON backup (likely running on a read-only serverless environment):", fsError);
+    }
 
     // Retrieve SMTP variables from environment
     const smtpHost = process.env.SMTP_HOST;
