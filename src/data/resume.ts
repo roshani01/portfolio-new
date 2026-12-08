@@ -60,7 +60,7 @@ export const resumeData: ResumeData = {
     github: "https://github.com/roshani01",
     linkedin: "https://www.linkedin.com/in/roshani-mahajan-97b51323b/",
     portfolio: "https://roshani-mahajan.dev",
-    summary: "Full Stack AI Developer with 1+ years of experience building scalable SaaS applications, HRMS platforms, and AI-powered solutions using Next.js, TypeScript, Node.js, PostgreSQL, LangChain, LangGraph, and OpenAI GPT-4. Experienced in developing end-to-end enterprise applications, intelligent automation, and production-ready AI solutions with clean, scalable architecture."
+    summary: "Full Stack AI Developer with 2+ years of experience building scalable SaaS applications, HRMS platforms, and AI-powered solutions using Next.js, TypeScript, Node.js, PostgreSQL, LangChain, LangGraph, and OpenAI GPT-4. Experienced in developing end-to-end enterprise applications, intelligent automation, and production-ready AI solutions with clean, scalable architecture."
   },
   experiences: [
     {
@@ -79,7 +79,7 @@ export const resumeData: ResumeData = {
       role: "Product Developer",
       company: "KDigital Technologies Pvt Ltd",
       location: "Hyderabad",
-      duration: "April 2025 – April 2026",
+      duration: "Oct 2024 – April 2026",
       highlights: [
         "Delivered and maintained 2 core products — an Enterprise Platform (LMS + CRM + RMS) and an E-commerce platform, owning the full lifecycle from development to deployment.",
         "Built scalable full-stack applications using Next.js, TypeScript, Node.js, and PostgreSQL with modular architectures, role-based workflows, and third-party integrations including Razorpay and BigShip.",
@@ -91,7 +91,7 @@ export const resumeData: ResumeData = {
       role: "Java Full Stack Developer Intern",
       company: "Digital Edify Technologies Pvt Ltd",
       location: "Hyderabad",
-      duration: "Oct 2024 – March 2025",
+      duration: "March 2024 – Aug 2024",
       highlights: [
         "Built and maintained a scalable HRMS managing complete employee lifecycle — onboarding, attendance, leave, and offboarding — using Next.js, TypeScript, and PostgreSQL.",
         "Developed end-to-end features implementing React Query for server state and Redux Toolkit for global state management with clean, modular architecture."
@@ -236,7 +236,7 @@ export const resumeData: ResumeData = {
     },
     {
       question: "What did she do at KDigital Technologies?",
-      answer: "At KDigital Technologies (April 2025 - April 2026), Roshani was a Product Developer. She delivered 4+ client-facing products (LMS, CRM, RMS, E-commerce) using Next.js and Postgres, and architected 3 LLM agents (Resume Builder, AI Coach, Sales Agent) utilizing LangChain and LangGraph.",
+      answer: "At KDigital Technologies (Oct 2024 - April 2026), Roshani was a Product Developer. She delivered 4+ client-facing products (LMS, CRM, RMS, E-commerce) using Next.js and Postgres, and architected 3 LLM agents (Resume Builder, AI Coach, Sales Agent) utilizing LangChain and LangGraph.",
       keywords: ["kdigital", "product developer", "previous job", "past experience"]
     },
     {

@@ -217,7 +217,7 @@ export default function Hero() {
                   <div className="grid grid-cols-2 gap-4">
                     <div className="p-4 rounded-2xl bg-[#0f1524] border border-border-dark hover:border-neon-cyan/20 transition-all duration-300">
                       <span className="text-[10px] text-text-secondary block uppercase font-mono">Experience</span>
-                      <span className="text-lg font-black text-neon-cyan">1+ Years</span>
+                      <span className="text-lg font-black text-neon-cyan">2+ Years</span>
                     </div>
                     <div className="p-4 rounded-2xl bg-[#0f1524] border border-border-dark hover:border-neon-blue/20 transition-all duration-300">
                       <span className="text-[10px] text-text-secondary block uppercase font-mono">AI Agents Deployed</span>

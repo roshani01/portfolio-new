@@ -19,7 +19,7 @@ export default function Experience() {
       <div className="absolute bottom-0 right-0 w-72 h-72 bg-neon-purple/5 rounded-full blur-[100px] pointer-events-none" />
 
       <div className="max-w-6xl mx-auto px-6 relative z-10">
-        
+
         {/* Section Heading */}
         <div className="text-center mb-16">
           <span className="text-xs font-bold uppercase tracking-widest text-neon-cyan bg-neon-cyan/10 px-3 py-1.5 rounded-full border border-neon-cyan/20">
@@ -37,7 +37,7 @@ export default function Experience() {
             const tags = tagsMap[exp.company] || [];
             return (
               <div key={idx} className="relative group">
-                
+
                 {/* Timeline Node Ring */}
                 <div className="absolute -left-[31px] sm:-left-[47px] top-1.5 w-6 h-6 rounded-full bg-bg-obsidian border-2 border-border-dark group-hover:border-neon-cyan flex items-center justify-center transition-colors duration-300 shadow-[0_0_8px_rgba(0,0,0,0.8)]">
                   <div className="w-2.5 h-2.5 rounded-full bg-border-dark group-hover:bg-neon-cyan transition-colors duration-300" />
@@ -45,7 +45,7 @@ export default function Experience() {
 
                 {/* Experience Card */}
                 <div className="glass-panel rounded-3xl p-6 sm:p-8 border border-border-dark hover:border-neon-cyan/25 transition-all duration-300 shadow-md group-hover:shadow-[0_10px_30px_rgba(6,182,212,0.03)] relative">
-                  
+
                   {/* Glowing Edge Line */}
                   <div className="absolute top-0 bottom-0 left-0 w-[3px] bg-gradient-to-b from-neon-cyan to-neon-blue rounded-l-full opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
 

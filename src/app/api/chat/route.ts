@@ -30,7 +30,7 @@ export async function POST(request: Request) {
 
     if (cleanedMsg.includes("experience") || cleanedMsg.includes("work") || cleanedMsg.includes("job") || cleanedMsg.includes("history")) {
       return NextResponse.json({
-        reply: "Roshani has over 1 year of experience building scalable AI & Full Stack applications. She is currently a Full Stack AI Developer at Hawk Sense Business Solutions, and was previously a Product Developer at KDigital Technologies. She also interned at Digital Edify Technologies.",
+        reply: "Roshani has over 2 years of experience building scalable AI & Full Stack applications. She is currently a Full Stack AI Developer at Hawk Sense Business Solutions, and was previously a Product Developer at KDigital Technologies. She also interned at Digital Edify Technologies.",
       });
     }
 
